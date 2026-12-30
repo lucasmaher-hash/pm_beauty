@@ -1,6 +1,6 @@
 # Paula-Bilder, 02.12.2026 · Codex / Imagegen
 
-Quellen: zehn von Lucas bereitgestellte WhatsApp-Bilddateien aus Downloads, Zuordnung und native Pixelmaße in `sources.json`. Webdateien: `Ammers website v1/images/paula-2026-12/` und `Paula's website/images/paula-2026-12/`.
+Quellen: zehn von Lucas bereitgestellte WhatsApp-Bilddateien aus Downloads, Zuordnung und native Pixelmaße in `sources.json`. Webdateien: `Ammers website v1/images/paula-2026-12/` und `pm_beauty/images/paula-2026-12/`.
 
 ## Unverändertes Hero-Original
 

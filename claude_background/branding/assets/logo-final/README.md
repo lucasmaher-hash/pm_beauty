@@ -1,6 +1,6 @@
 # PM Beauty · finales Logo
 
-Quelle: Figma-Datei „paula-webseite", Knoten `1:32` („Group 1"), gewählt von Lucas am 18.10.2026.
+Quelle: Figma-Datei „pm_beauty", Knoten `1:32` („Group 1"), gewählt von Lucas am 18.10.2026.
 
 | Datei | Zweck |
 |---|---|

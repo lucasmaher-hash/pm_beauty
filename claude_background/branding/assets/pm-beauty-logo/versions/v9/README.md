@@ -6,4 +6,4 @@ The SVG traces the letter structure as two editable strokes: the main continuous
 
 Files: `source-sketch.jpeg` is the original reference; `pm-monogram.svg` is the transparent vector; `preview.png` shows the Figma component on Paula's cream background.
 
-Figma: [editable component](https://www.figma.com/design/ggdHcm9PScFCjahKxyFqDB/paula-webseite?node-id=32-5). Older logo versions are unchanged.
+Figma: [editable component](https://www.figma.com/design/ggdHcm9PScFCjahKxyFqDB/pm_beauty?node-id=32-5). Older logo versions are unchanged.

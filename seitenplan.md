@@ -1,6 +1,6 @@
 # Seitenplan: PM Beauty Website
 
-Stand 31.10.2026. Nachträglicher Abgleich der gebauten Seite (`Paula's website/index.html`) mit dem Briefing, kein vorab durchlaufener Planungsschritt. Ersetzt die von Ammers Prompt vorgeschlagene `skizze.jpg` durch eine Textskizze.
+Stand 31.10.2026. Nachträglicher Abgleich der gebauten Seite (`pm_beauty/index.html`) mit dem Briefing, kein vorab durchlaufener Planungsschritt. Ersetzt die von Ammers Prompt vorgeschlagene `skizze.jpg` durch eine Textskizze.
 
 ## Modell
 
@@ -71,7 +71,7 @@ Die übrige Abschnittsreihenfolge bleibt bestehen. Nach Lucas’ anschließender
 
 ## Zwei aktive Auftritte, 02.12.2026
 
-- `/`: aktuelle Paula-Website mit dem v1-Layout, Italiana, PM-BEAUTY-Schriftzug im Header und Footer, neuen Hochformat-Schulungsstillleben und ohne animierte Konturen. Paulas bestätigte Inhalte bleiben maßgeblich; keine Titel-Vorschaubilder, Fotos nur im geöffneten Behandlungspanel.
+- `/`: aktuelle pm_beauty mit dem v1-Layout, Italiana, PM-BEAUTY-Schriftzug im Header und Footer, neuen Hochformat-Schulungsstillleben und ohne animierte Konturen. Paulas bestätigte Inhalte bleiben maßgeblich; keine Titel-Vorschaubilder, Fotos nur im geöffneten Behandlungspanel.
 - `/v2/`: Ammers Kursversion mit fließendem Hintergrund und schrägen Frames, Footer ebenfalls PM BEAUTY.
 - V1 ist archiviert. `/v1/` und seine alten HTML-Unterseiten leiten auf die entsprechende Seite des offiziellen Auftritts um; keine dritte aktive Hauptseite. Alte Datei-Links bleiben kompatibel.
 

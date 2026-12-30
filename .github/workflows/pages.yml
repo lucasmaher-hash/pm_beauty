@@ -25,7 +25,7 @@ jobs:
         # Alte Adressen /index-experimentell.html und /1/ leiten weiter.
         run: |
           mkdir _site
-          cp -R "Paula's website/." _site/
+          cp -R "pm_beauty/." _site/
           cp -R claude_background/branding _site/branding
           cp workflow.md briefing.md _site/branding/
           cp -R "Ammers website v2" _site/v2

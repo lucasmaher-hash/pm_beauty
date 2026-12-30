@@ -30,6 +30,6 @@ Create a new composition of this existing PM Beauty training still-life, using t
 
 ## Endgültige Auswahl nach Lucas’ späterer Entscheidung
 
-Die aktuelle Paula-Website übernimmt das v1-Layout. Deshalb werden auf der aktiven Hauptseite die Hochformat-Motive `schulung-lash-brow-portrait-v1` (1086 × 1448 px, 3:4) und `schulung-manicure-portrait-v1` (1060 × 1484 px, 5:7) verwendet. PNG-Master liegen hier, WebP-Dateien mit 480-/960-px-Varianten unter `Paula's website/images/mockups/`. Der v1-Quellenstand enthält dieselben Bilder. Die beiden breiten PNG-Kompositionen bleiben erhalten, ihre zunächst vorbereiteten ungenutzten Web-Derivate wurden wieder entfernt. V2 nutzt seine bisherigen unveränderten Bilder.
+Die aktuelle pm_beauty übernimmt das v1-Layout. Deshalb werden auf der aktiven Hauptseite die Hochformat-Motive `schulung-lash-brow-portrait-v1` (1086 × 1448 px, 3:4) und `schulung-manicure-portrait-v1` (1060 × 1484 px, 5:7) verwendet. PNG-Master liegen hier, WebP-Dateien mit 480-/960-px-Varianten unter `pm_beauty/images/mockups/`. Der v1-Quellenstand enthält dieselben Bilder. Die beiden breiten PNG-Kompositionen bleiben erhalten, ihre zunächst vorbereiteten ungenutzten Web-Derivate wurden wieder entfernt. V2 nutzt seine bisherigen unveränderten Bilder.
 
 Die Bilddateien sind rechteckig, die vorhandenen Rahmen beschneiden sie responsiv. Es wurden weder neue Frame-Formen noch Bildtexte erzeugt. Das PM-Zeichen ist eine separate vorhandene SVG-Ebene.

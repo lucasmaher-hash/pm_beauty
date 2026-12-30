@@ -13,7 +13,7 @@ Statische HTML/CSS/JavaScript-Website auf GitHub Pages mit bestehender Domain pa
 - [ ] 🧑 **Auf einem echten iPhone prüfen, ca. 5 Minuten.** paula-maher.de in Safari öffnen, eine Behandlung lesen und bis zur Beautinda-Buchungsseite wechseln. Keine Buchung oder Zahlung zum Test auslösen. **Erkennbar daran:** Inhalt, Menü und Buchungsübergang funktionieren auf Paulas tatsächlichem Gerät.
 
 Bereits überprüfte technische Fakten / Quellen:
-- Deployment und Domain: `.github/workflows/pages.yml`, `Paula's website/CNAME`.
+- Deployment und Domain: `.github/workflows/pages.yml`, `pm_beauty/CNAME`.
 - GitHub Pages protokolliert IP-Adressen zu Sicherheitszwecken: [GitHub Pages-Dokumentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
 - Anbieteradresse und Datenverarbeitung: [GitHub-Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - Die EU-OS-Plattform wurde eingestellt; deshalb wurde der veraltete Link entfernt: [EU-Kommission](https://consumer-redress.ec.europa.eu/site-relocation_en).

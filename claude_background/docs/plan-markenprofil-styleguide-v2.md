@@ -27,7 +27,7 @@ Bestätigte Mängel der jetzigen Seiten [geprüft am 30.11.]:
 
 ## 2. Vorgehen
 
-Regel aus `Paula_Webseite/CLAUDE.md`: Grundsätzliches zuerst in `design.md`, dann die Seiten. Eine Änderung pro Schritt, jeder Schritt in `workflow.md`, danach Commit und Push.
+Regel aus `pm_beauty/CLAUDE.md`: Grundsätzliches zuerst in `design.md`, dann die Seiten. Eine Änderung pro Schritt, jeder Schritt in `workflow.md`, danach Commit und Push.
 
 1. **design.md angleichen** (`Gemeinsam/Marke/design.md`): Abschnitt „v2-Look“ mit Fließpaletten, Fast-Weiß-Rahmen, Textfarbe auf Dunkel, 3/12-px-Rahmenmaß, Formen, Bewegungsregeln. Alte Werte bleiben als Basis der Live-Seite stehen.
 2. **Technische Basis**: beide Seiten laden dieselben CSS-Versionen wie `index.html` und `js/service-variant.js`. Die Skriptteile sind einzeln abgesichert (`if (!grid) return` usw.), Ovale/Bewertungen laufen dort also leer [vermutet, in Schritt 2 prüfen]. Den 404 auf `service-tuner.js` entfernen. Kein neues Skript, keine Kopie.
